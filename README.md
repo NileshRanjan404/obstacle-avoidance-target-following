@@ -7,6 +7,11 @@ RC car that someone drives around, so the target never stays still.
 It runs ROS 2 Jazzy on a Raspberry Pi, with an Arduino GIGA R1 handling the motor and steering.
 
 <p align="center">
+  <a href="docs/video/agv_demo.mp4"><img src="docs/video/agv_demo.gif" width="80%" alt="The robot following the yellow ball on the RC car"></a>
+</p>
+<p align="center"><em>The robot following the ball around the arena. Click for the full-quality video.</em></p>
+
+<p align="center">
   <img src="docs/images/robot_front_camera.jpg" width="32%" alt="Front view: Logitech C270 webcam below the YDLidar">
   <img src="docs/images/robot_top_lidar.jpg" width="32%" alt="Top view: YDLidar TG15 above the Arduino GIGA and wiring">
   <img src="docs/images/robot_side_electronics.jpg" width="32%" alt="Side view: buck converter, motor driver and power wiring">
