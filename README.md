@@ -35,7 +35,8 @@ It runs ROS 2 Jazzy on a Raspberry Pi, with an Arduino GIGA R1 handling the moto
 | Main computer | Raspberry Pi 5 (also tested on a Pi 4), Ubuntu 24.04, ROS 2 Jazzy |
 | Motor controller | Arduino GIGA R1 over USB |
 | Drive | One DC gear motor through a BTS7960 driver (pins 5, 6, 7, 8) |
-| Steering | Servo on pin 9 driving a 3D-printed linkage |
+| Steering | TowerPro MG946R metal-gear servo on pin 9, driving a 3D-printed Ackermann linkage |
+| Bearings | 2 × KFL08 pillow-block flange bearings (8 mm bore) |
 | Encoder | Channel A on pin 2, 2340 counts per wheel turn |
 | Lidar | YDLidar TG15 |
 | Camera | Logitech C270 webcam, 640×480 |

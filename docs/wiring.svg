@@ -73,9 +73,9 @@
 
   <!-- Servo -->
   <rect class="box" x="720" y="230" width="200" height="80"/>
-  <text class="t" x="820" y="260" text-anchor="middle">Steering servo</text>
+  <text class="t" x="820" y="260" text-anchor="middle">MG946R servo</text>
   <text class="s" x="820" y="280" text-anchor="middle">centre 94° · ±11° at wheels</text>
-  <text class="s" x="820" y="298" text-anchor="middle">Ackermann linkage</text>
+  <text class="s" x="820" y="298" text-anchor="middle">steering · Ackermann linkage</text>
   <path class="sig" d="M600,276 L720,276"/>
 
   <!-- IMU -->
