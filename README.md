@@ -44,6 +44,24 @@ It runs ROS 2 Jazzy on a Raspberry Pi, with an Arduino GIGA R1 handling the moto
 Measured from the middle of the rear axle: wheelbase 14 cm, front bumper 20.5 cm, rear bumper
 4.5 cm, width 28 cm. The lidar is 8 cm forward, the camera 20.5 cm.
 
+## Wiring
+
+<p align="center"><img src="docs/wiring.svg" width="90%" alt="Wiring diagram"></p>
+
+| GIGA pin | Goes to | Notes |
+|---|---|---|
+| D5 | BTS7960 RPWM | forward PWM |
+| D6 | BTS7960 LPWM | reverse PWM |
+| D7 | BTS7960 R_EN | enable |
+| D8 | BTS7960 L_EN | enable |
+| D9 | Steering servo signal | servo powered from the buck converter |
+| D2 | Encoder channel A | `INPUT_PULLUP`, counted on every edge |
+| D20 / D21 | MPU6050 SDA / SCL | fitted, not used |
+| USB | Raspberry Pi | serial at 115200 |
+
+The lidar (through its CP2102 adapter) and the webcam plug into the Pi's USB ports. All grounds
+are joined. The Pi has its own 5 V / 5 A supply, because sharing one with the motor made it brown out.
+
 ## CAD
 
 Everything I designed for the chassis is in [`cad`](cad):
