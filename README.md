@@ -44,6 +44,15 @@ It runs ROS 2 Jazzy on a Raspberry Pi, with an Arduino GIGA R1 handling the moto
 Measured from the middle of the rear axle: wheelbase 14 cm, front bumper 20.5 cm, rear bumper
 4.5 cm, width 28 cm. The lidar is 8 cm forward, the camera 20.5 cm.
 
+## CAD
+
+Everything I designed for the chassis is in [`cad`](cad):
+
+- `full_robot.f3z`: the whole robot in Fusion 360 (a few parts changed after this version)
+- `laser_cut/`: the base and middle chassis plates and the lidar top plate (`.dxf`)
+- `3d_print/`: the Ackermann wheel joints (left and right), tie-rod link, servo link, an extra
+  link and a C clamp (`.stl`)
+
 ## How the code is split
 
 ```
@@ -156,6 +165,7 @@ src/agv_follower/        ROS 2 package (nodes, config, launch, tests)
 tools/                   calibration scripts
 tools/sim/               ROS simulator for the Pi
 tools/learn/             fast simulator and tuning
+cad/                     Fusion 360 model, laser-cut plates, 3D-print parts
 docs/images/             photos
 deploy.sh, flash_firmware.sh, env.sh
 ```
