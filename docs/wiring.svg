@@ -87,7 +87,7 @@
   <!-- Power -->
   <rect class="box" x="420" y="450" width="180" height="70"/>
   <text class="t" x="510" y="480" text-anchor="middle">Battery</text>
-  <text class="s" x="510" y="500" text-anchor="middle">main pack</text>
+  <text class="s" x="510" y="500" text-anchor="middle">14.8 V 4S Li-ion · 2800 mAh · XT-60</text>
   <rect class="box" x="720" y="450" width="200" height="70"/>
   <text class="t" x="820" y="480" text-anchor="middle">Buck converter</text>
   <text class="s" x="820" y="500" text-anchor="middle">servo supply</text>
