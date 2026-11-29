@@ -64,6 +64,10 @@ Measured from the middle of the rear axle: wheelbase 14 cm, front bumper 20.5 cm
 The lidar (through its CP2102 adapter) and the webcam plug into the Pi's USB ports. All grounds
 are joined. The Pi has its own 5 V / 5 A supply, because sharing one with the motor made it brown out.
 
+**Tip:** it's best to power the lidar from its own 5 V supply instead of the Pi's USB port. The
+lidar's motor draws a lot of current at start-up, which can push the Pi into undervoltage. Keep
+only the lidar's data line on the Pi's USB, and join the grounds.
+
 ## CAD
 
 Everything I designed for the chassis is in [`cad`](cad):
